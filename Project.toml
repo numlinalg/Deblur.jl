@@ -1,0 +1,7 @@
+name = "Deblur"
+uuid = "929f3771-711b-4e58-99c4-8114dd59ed3f"
+authors = ["Adrian Maldonado <maldonadod@uchicago.edu", "Vivak Patel <vp314@users.noreply.github.com>"]
+version = "0.1.0"
+
+[compat]
+julia = "1.12.3"
