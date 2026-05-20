@@ -1,3 +1,3 @@
 var documenterSearchIndex = {"docs":
-[{"location":"#Deblur","page":"Home","title":"Deblur","text":"Documentation for Deblur.\n\n","category":"section"}]
+[{"category":"section","location":"#Deblur","page":"Home","text":"Documentation for Deblur.\n\n","title":"Deblur"}]
 }
