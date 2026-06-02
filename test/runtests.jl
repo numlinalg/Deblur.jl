@@ -1,6 +1,8 @@
-using Deblur
 using Test
+using Deblurring
 
-@testset "Deblur.jl" begin
-    # Write your tests here.
+@testset "Deblurring.jl" begin
+
+    include("wiener_test.jl")
+
 end
